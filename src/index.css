@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-ivory text-ink font-sans antialiased}
+section{@apply max-w-6xl mx-auto px-6 py-24 scroll-mt-16}
+h2{@apply text-4xl md:text-5xl font-extrabold tracking-tight mb-10}
+input,textarea{@apply w-full bg-transparent border-b border-ink/30 py-3 focus:outline-none focus:border-blue}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
